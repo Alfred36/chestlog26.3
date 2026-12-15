@@ -1,0 +1,7 @@
+{
+  "chestlog.title": "Withdrawal Log",
+  "chestlog.page": "Page %s of %s",
+  "chestlog.empty": "Nobody has taken anything out of this chest yet.",
+  "chestlog.continued": "(cont.)",
+  "chestlog.not_tracked": "This container is not logged."
+}

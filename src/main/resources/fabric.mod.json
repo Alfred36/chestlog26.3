@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "chestlog",
+  "version": "${version}",
+  "name": "Chest Log",
+  "description": "Zeigt in einem Buch, wer zuletzt etwas aus einer Truhe genommen hat.",
+  "authors": [],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.chestlog.ChestLogMod"],
+    "client": ["dev.chestlog.client.ChestLogClient"]
+  },
+  "mixins": [
+    "chestlog.mixins.json",
+    { "config": "chestlog.client.mixins.json", "environment": "client" }
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

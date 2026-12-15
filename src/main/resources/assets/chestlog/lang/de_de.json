@@ -1,0 +1,7 @@
+{
+  "chestlog.title": "Entnahme-Protokoll",
+  "chestlog.page": "Seite %s von %s",
+  "chestlog.empty": "Aus dieser Truhe hat sich noch niemand etwas genommen.",
+  "chestlog.continued": "(Forts.)",
+  "chestlog.not_tracked": "Für diesen Behälter wird kein Protokoll geführt."
+}
